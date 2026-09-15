@@ -18,10 +18,8 @@ tags: [sabaetezadrazavi,cosmology,astrophysics,quantumgravity,machinelearning,qu
    
 ## About Me
 
-I'm a theoretical physicist seeking ways to bring together experiments and theoretical concepts in Quantum Gravity(QG), the holy grail of physics.
-My interest spans a wide range of topics related to the Phenomenology of Quantum Gravity (or PQG or Pretty Quantum Gravity!) using different theoretical tools, observations, and table-top experiments. I have experience working with large cosmological data and simulations as well as exploring ways to operationally approach the question of Quantum Gravity using Quantum Information tools. You can read more about my research in the research section. Currently I spend most of my time developing tools to study Quantum Field Theories in Curved backgrounds, these background are those we're interested in, in physical scenarios like Cosmology :).
-
-This is an exciting time for Quantum Gravity. After decades of pure theoretical efforts in the field, recent progress in multi-messenger astronomy and quantum technology enabling table-top experiments for QG has opened new promising windows to finally ask our questions from nature directly!
+I'm a theoretical physicist seeking ways to bring together experiments and theoretical concepts in Quantum Gravity, the holy grail of physics.
+My interest spans a wide range of topics related to the Phenomenology of Quantum Gravity using different theoretical tools, observations, and table-top experiments. I have experience working with large cosmological data and simulations as well as exploring ways to operationally approach the question of Quantum Gravity using Quantum Information tools. You can read more about my research in the research section. Currently I spend most of my time developing tools to study Quantum Field Theories in Curved backgrounds, these background are those we're interested in, in physical scenarios like Cosmology.
 
 
 
@@ -48,12 +46,3 @@ This is an exciting time for Quantum Gravity. After decades of pure theoretical 
 - **[Sharif University of Technology](https://en.sharif.edu/)**
   <span style="color:white"> , Research Assistant - Physics Department - Iran, Tehran - December 2020 to December 2021 - with Shant Baghram, Sadegh Raeisi  
     *Project: Studying the large scale dark matter structure formation using deep learning methods* - </span> [Data: gevolution simulation snapshots](https://arxiv.org/abs/1604.06065)
-
-
-
-## Interests
-
-- <p style="color:white;"> Quantum Field Theory in Curved Backgrounds </p>
-- <p style="color:white;"> Early Universe Quantum Cosmology and Emergence of Classicality </p>
-- <p style="color:white;"> Quantum Information tools in Quantum Gravity </p>
-- <p style="color:white;"> Observational Large Scale Cosmology, particularly to answer questions in fundamental physics </p>
