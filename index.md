@@ -25,7 +25,7 @@ My interest spans a wide range of topics related to the Phenomenology of Quantum
 
 ## Education
 
-- **[The University of Chicago](https://astrophysics.uchicago.edu/)**  <span style="color:white">, United States (Illinois) - Chicago - Ph.D. in Astronomy and Astrophysics, Starting September 2023 </span>
+- **[The University of Chicago](https://astrophysics.uchicago.edu/)**  <span style="color:white">, United States (Illinois) - Chicago - Ph.D. in Astronomy and Astrophysics, 2023 - present </span>
 
 - **[Perimeter Institute for Theoretical Physics](https://perimeterinstitute.ca/)**<span style="color:white"> and</span> **[University of Waterloo](https://uwaterloo.ca/)** <span style="color:white">, Canada (Ontario) - Waterloo - PSI program, MSc in Theoretical Physics, 2023 - *Master Thesis: Gravity-Mediated Entanglement: an operational perspective", Supervised by Lucien Hardy.*</span>
 
