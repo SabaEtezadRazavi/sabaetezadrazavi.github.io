@@ -12,9 +12,6 @@ tags: [sabaetezadrazavi,cosmology,astrophysics,quantumgravity,machinelearning,qu
 <style>p{color:White;}</style>
 
 
-
-<h1 align="center"> <p style="color:orange;"> Welcome to my Homepage </p> </h1>
-
    
 ## About Me
 
