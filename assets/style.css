@@ -173,13 +173,16 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-off
 @media(max-width:780px){.detail-project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.detail-project-grid{grid-template-columns:1fr}.detail-thumbnail{aspect-ratio:1.8}.detail-project-copy{padding:18px}}
 
-/* The observatory photograph keeps its entire portrait aspect ratio. */
+/* The observatory photograph uses the original Field Notes arched frame. */
 .hero .hero-photo{width:100%;max-width:405px;min-height:0;aspect-ratio:3/4;max-height:none;border-radius:3px;justify-self:center;display:block;background:var(--panel);border:4px double var(--line)}
 .hero .hero-photo::before,.hero .hero-photo::after{display:none}
 .hero .hero-photo img{position:static;display:block;width:100%;height:100%;object-fit:contain}
-[data-theme=editorial] .hero .hero-photo{border-radius:3px}
-@media(max-width:900px){.hero .hero-photo{aspect-ratio:3/4!important;max-height:none;max-width:350px}}
-@media(max-width:560px){.hero .hero-photo{aspect-ratio:3/4!important;max-width:300px}}
+[data-theme=editorial] .hero .hero-photo{max-width:none;aspect-ratio:4/4.5;border-radius:50% 50% 6px 6px;background:var(--hero);border:4px double var(--line);overflow:hidden}
+[data-theme=editorial] .hero .hero-photo img{object-fit:cover;object-position:center 78%}
+@media(max-width:900px){.hero .hero-photo{aspect-ratio:3/4!important;max-height:none;max-width:350px}
+ [data-theme=editorial] .hero .hero-photo{aspect-ratio:4/4.5!important;max-width:350px}}
+@media(max-width:560px){.hero .hero-photo{aspect-ratio:3/4!important;max-width:300px}
+ [data-theme=editorial] .hero .hero-photo{aspect-ratio:4/4.5!important;max-width:300px}}
 
 /* Three replaceable, original geometric research marks. */
 .project-art{display:grid;place-items:center}

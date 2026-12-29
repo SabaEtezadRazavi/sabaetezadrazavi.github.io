@@ -4,7 +4,7 @@ A custom, dependency-free static website. This is a proposed replacement for sab
 
 ## Preview and choose a design
 
-Open the accompanying `saba-website-preview.html` in a web browser. Click Observatory, Field Notes or Gallery in the top preview bar to see the same website in three different design directions. Navigation and the publication search work offline. For deployment, set the `theme` value in `settings.json` to `observatory`, `editorial`, or `gallery`. The preview-only style switch is not shown on the published site. Field Notes is the chosen default. Your observatory photograph is in `assets/observatory-portrait.jpg`, framed at its original 3:4 aspect ratio.
+Open the accompanying `saba-website-preview.html` in a web browser. Click Observatory, Field Notes or Gallery in the top preview bar to see the same website in three different design directions. Navigation and the publication search work offline. For deployment, set the `theme` value in `settings.json` to `observatory`, `editorial`, or `gallery`. The preview-only style switch is not shown on the published site. Field Notes is the chosen default. Your observatory photograph is in `assets/observatory-portrait.jpg`, displayed inside the original arched, double-lined Field Notes frame; CSS crops the sky and edges slightly, while keeping the original photo file intact.
 
 ## Edit the content
 
