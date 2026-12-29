@@ -2,4 +2,4 @@ I am a theoretical physicist and PhD student in Astronomy & Astrophysics at the 
 
 My work brings together ideas from quantum information, theoretical physics, and cosmological observations.
 
-Outside physics, I enjoy exploring new places, walking and biking around cities, discovering antique bookstores, reading, and writing about the books I read.
+Outside physics, I enjoy exploring new places, climbing, walking and biking around cities, discovering antique bookstores, reading, and writing about the books I read.
