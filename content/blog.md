@@ -1,1 +1,1 @@
-Writing is the part of the job that I like the most. This is my try to not allow machines to take that away from me.
+I think through writing! This is my attempt not to let machines take that away from me!
