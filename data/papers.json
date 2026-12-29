@@ -1,0 +1,10 @@
+{
+  "source": "INSPIRE-HEP",
+  "updated": "2026-12-28",
+  "papers": [
+    {"id":3248009,"title":"Generalized Symmetries and Soft Gravitons","authors":["Saba Etezad-Razavi","Jaipratap Singh Grewal","Austin Joyce","Eric Y. Yang"],"date":"2026-12-23","arxiv":"2612.39790","category":"hep-th","journal":"","doi":"","status":"Preprint"},
+    {"id":2867143,"title":"A New Approach for Constraining Large-scale Temperature Fluctuations in the Intergalactic Medium","authors":["Saba Etezad-Razavi","Sarah E. I. Bosman","Frederick B. Davies"],"date":"2025-01-09","arxiv":"2501.05575","category":"astro-ph.CO","journal":"Astrophys. J. 998 (2026), 179","doi":"10.3847/1538-4357/ae3684","status":"Published"},
+    {"id":2661953,"title":"Paradox with phase-coupled interferometers","authors":["Saba Etezad-Razavi","Lucien Hardy"],"date":"2023-05-23","arxiv":"2305.14241","category":"quant-ph","journal":"Phys. Rev. A 110 (2024), 042214","doi":"10.1103/PhysRevA.110.042214","status":"Published"},
+    {"id":1998362,"title":"Cosmic velocity, density, and halo mass function: Insights from deep learning","authors":["Saba Etezad-Razavi","Erfan Abbasgholinejad","Mohammad-Hadi Sotoudeh","Farbod Hassani","Sadegh Raeisi","Shant Baghram"],"date":"2021-12-29","arxiv":"2112.14743","category":"astro-ph.CO","journal":"Phys. Rev. D 111 (2025), 043521","doi":"10.1103/PhysRevD.111.043521","status":"Published"}
+  ]
+}

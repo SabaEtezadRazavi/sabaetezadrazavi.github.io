@@ -1,9 +1,9 @@
-# project
-_site
-.sass-cache
-.vagrant
-
-# general
+_site/
+preview.html
+__pycache__/
+*.pyc
+.sass-cache/
+.vagrant/
 .DS_Store
 Thumbs.db
 ehthumbs.db
