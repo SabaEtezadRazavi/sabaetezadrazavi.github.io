@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Quantum Fields, Gravity & Cosmology",
+    "slug": "quantum-fields-gravity-cosmology",
+    "subtitle": "Quantum field theory, higher-form symmetries, cosmological correlators, and time",
+    "art": "cosmo",
+    "image": ""
+  },
+  {
+    "title": "Large-Scale Structure & Observational Cosmology",
+    "slug": "observational-cosmology",
+    "subtitle": "Cosmological observations, large-scale structure, the intergalactic medium, and gravitational waves",
+    "art": "structure",
+    "image": ""
+  },
+  {
+    "title": "Quantum Information & Gravity",
+    "slug": "quantum-information-gravity",
+    "subtitle": "Gravity-mediated entanglement, quantum information, and algebraic approaches to LOCC",
+    "art": "entangle",
+    "image": ""
+  }
+]

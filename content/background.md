@@ -1,0 +1,3 @@
+- **University of Chicago** — PhD in Astronomy & Astrophysics, 2023–present
+- **Perimeter Institute & University of Waterloo** — MSc in Theoretical Physics, 2023
+- **Sharif University of Technology** — BSc in Physics, 2022

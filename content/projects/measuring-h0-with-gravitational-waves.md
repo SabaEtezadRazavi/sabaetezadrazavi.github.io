@@ -1,0 +1,5 @@
+It sounds insane, but this is actually a long-known important question for astronomers and cosmologists. Not only for itself but because it is a question from the fundamental laws of physics! Traditionally there have been two important measurements by the best cosmologists in the world to find the answer. Still, these measurements are in huge disagreement with each other (huge in terms of statistics!)! Something should be really wrong about at least one of them! A new independent way to measure this expansion rate is needed!
+
+I’m trying to answer the question of the Universe’s expansion rate using the new window opened for us by LIGO and gravitational waves. It’s not a new method. For instance, one can find more about the measurement of H0 via novel methods using gravitational waves by the LIGO/Virgo collaboration [here](https://arxiv.org/pdf/2111.03604.pdf).
+
+What is new is how different assumptions about our universe (different cosmological models) can affect these methods? How robust are these measurements with gravitational waves? It’s yet to be found! I’ll tell more about my results when I know them!!

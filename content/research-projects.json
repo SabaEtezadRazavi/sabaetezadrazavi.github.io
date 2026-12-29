@@ -1,0 +1,91 @@
+[
+  {
+    "category": "quantum-fields-gravity-cosmology",
+    "slug": "cosmological-correlators",
+    "title": "Cosmological correlators",
+    "image": "",
+    "image_alt": "",
+    "links": []
+  },
+  {
+    "category": "quantum-fields-gravity-cosmology",
+    "slug": "higher-form-symmetries",
+    "title": "Higher-form symmetries in Einstein gravity",
+    "image": "",
+    "image_alt": "",
+    "links": []
+  },
+  {
+    "category": "quantum-fields-gravity-cosmology",
+    "slug": "clocks-and-observers",
+    "title": "Clocks and observers",
+    "image": "",
+    "image_alt": "",
+    "links": []
+  },
+  {
+    "category": "observational-cosmology",
+    "slug": "large-scale-structure-and-machine-learning",
+    "title": "Large-scale structure and machine learning",
+    "image": "assets/research/deep-learning-original.jpg",
+    "image_alt": "Architecture of the convolutional neural network used to investigate dark matter halo mass",
+    "links": [
+      [
+        "Paper",
+        "https://arxiv.org/abs/2112.14743"
+      ],
+      [
+        "GitHub project",
+        "https://github.com/Machine-Learning-in-Structure-formation/NLSFML"
+      ]
+    ]
+  },
+  {
+    "category": "observational-cosmology",
+    "slug": "tau-and-igm-temperature-fluctuations",
+    "title": "τ and temperature fluctuations in the IGM",
+    "image": "assets/research/IGM.png",
+    "legacy_image": "img/IGM.png",
+    "original_image_url": "https://sabaetezadrazavi.github.io/img/IGM.png",
+    "image_alt": "Original figure from the intergalactic medium temperature-fluctuation project",
+    "links": [
+      [
+        "Paper",
+        "https://arxiv.org/abs/2501.05575"
+      ]
+    ]
+  },
+  {
+    "category": "observational-cosmology",
+    "slug": "measuring-h0-with-gravitational-waves",
+    "title": "Measuring H₀ with gravitational waves",
+    "image": "assets/research/posterior-gw-original.png",
+    "image_alt": "Posterior distributions of gravitational-wave event parameters",
+    "links": [
+      [
+        "LIGO/Virgo reference",
+        "https://arxiv.org/abs/2111.03604"
+      ],
+      [
+        "GitHub project",
+        "https://github.com/SabaEtezadRazavi/GWAstro"
+      ]
+    ]
+  },
+  {
+    "category": "quantum-information-gravity",
+    "slug": "non-locality-in-gravity-mediated-entanglement",
+    "title": "Non-locality in gravity-mediated entanglement",
+    "image": "",
+    "image_alt": "",
+    "links": []
+  },
+  {
+    "category": "quantum-information-gravity",
+    "slug": "algebraic-locc",
+    "title": "Algebraic LOCC",
+    "image": "",
+    "image_alt": "",
+    "links": []
+  }
+]
