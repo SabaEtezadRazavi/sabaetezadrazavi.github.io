@@ -158,7 +158,7 @@ def publications(preview):
     return intro('Publications','Papers and preprints from my INSPIRE-HEP publication record.')+f'''<section class="publication-index" data-publication-index><div class="pub-tools"><p class="source-line">INSPIRE data as of: {esc(PAPERS['updated'])} · {external(SET['inspire_profile'],'INSPIRE profile ↗')}</p><input type="search" aria-label="Search publications" placeholder="Search publications" data-paper-search></div><div class="publication-filters" role="group" aria-label="Filter by research area">{buttons}</div><ul class="paper-list">{''.join(paper_row(p,True) for p in PAPERS['papers'])}</ul><p class="empty" data-paper-empty hidden aria-live="polite">No matching papers.</p></section>'''
 
 def research(preview):
-    return intro('Research')+project_cards(preview)
+    return intro('Research')+f'<div class="inset research-writing">{read_md("research-intro.md")}</div>'+project_cards(preview)
 
 def blog(preview):
     channels = [
