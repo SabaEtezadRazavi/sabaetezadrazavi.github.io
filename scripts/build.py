@@ -163,8 +163,7 @@ def research(preview):
 def blog(preview):
     channels = [
         ('Book reviews','Goodreads','goodreads'),
-        ('Personal writing and reflections on the chaotic world','Instagram','instagram'),
-        ('Other writings','Substack','substack')
+        ('Personal writings and reflections on the chaotic world','Substack','substack')
     ]
     cards=[]
     for label,platform,field in channels:
