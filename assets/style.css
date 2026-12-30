@@ -203,3 +203,53 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-off
 .qubit.q-a{left:17%}.qubit.q-b{right:17%}
 .correlation{left:25%;right:25%;top:49%;height:1px;border-top:1.5px dashed var(--accent)}
 .detail-project-card .project-art{height:auto;min-height:140px;aspect-ratio:1.75}
+
+/* Bilingual navigation. Language links work without JavaScript. */
+.header-controls{display:flex;align-items:center;justify-content:flex-end;gap:22px;flex-wrap:wrap;min-width:0}
+.language-switch{display:flex;align-items:center;flex:none;gap:3px;border:1px solid var(--line);border-radius:3px;padding:3px;font-size:12px;line-height:1.5}
+.language-switch a{display:block;padding:4px 9px;text-decoration:none;white-space:nowrap;color:var(--muted)}
+.language-switch a[aria-current=true]{background:var(--panel);color:var(--text);font-weight:700}
+.language-switch a:hover{color:var(--accent)}
+.language-switch a[lang=fa]{font-family:Tahoma,Arial,sans-serif}
+@media(max-width:900px){
+ .header-controls{justify-content:flex-start;gap:10px 16px;width:100%}
+}
+@media(max-width:560px){
+ .header-controls{gap:6px 12px}
+ .language-switch a{padding:3px 8px}
+}
+
+/* Persian typography and natural RTL reading order. Scientific figures and
+   original bibliographic titles retain their native direction. */
+html[lang=fa]{font-family:Tahoma,Arial,sans-serif;line-height:1.9}
+html[lang=fa] body{--serif:Tahoma,Arial,sans-serif;--heading:var(--serif)}
+html[lang=fa] [data-theme=gallery]{--heading:Tahoma,Arial,sans-serif}
+html[lang=fa] .brand,html[lang=fa] .eyebrow,html[lang=fa] .status,
+html[lang=fa] .hero h1,html[lang=fa] .page-intro h1,html[lang=fa] .section-rule h2,
+html[lang=fa] .section-title,html[lang=fa] .project-copy h3,
+html[lang=fa] .detail-project-copy h3,html[lang=fa] .entry-section,
+html[lang=fa] .entry h3,html[lang=fa] .blog-lede,html[lang=fa] .writing-channel h2{letter-spacing:0}
+html[lang=fa] .hero h1{font-size:clamp(42px,5.4vw,76px);line-height:1.4;font-style:normal;font-weight:500}
+html[lang=fa] .page-intro h1{font-size:clamp(36px,5.3vw,67px);line-height:1.4}
+html[lang=fa] .section-rule h2,html[lang=fa] .section-title,
+html[lang=fa] .project-copy h3,html[lang=fa] .detail-project-copy h3,
+html[lang=fa] .entry-section,html[lang=fa] .entry h3,html[lang=fa] .writing-channel h2{line-height:1.65}
+html[lang=fa] .blog-lede{line-height:1.8}
+html[lang=fa] .project-subtitle{line-height:1.85}
+html[lang=fa] .inset ul{padding-right:20px;padding-left:0}
+html[lang=fa] .publication-filter{text-align:right;line-height:1.7}
+html[lang=fa] .writing-channel{border-right:0;border-left:1px solid var(--line);padding:24px 24px 28px}
+html[lang=fa] .writing-channel:first-child{padding-right:0}
+html[lang=fa] .writing-channel:last-child{border-left:0}
+html[lang=fa] .arrow{transform:scaleX(-1)}
+html[lang=fa] .paper h3[lang=en]{font-family:Georgia,'Times New Roman',serif;text-align:left}
+html[lang=fa] .paper p[lang=en]{font-family:Arial,Helvetica,sans-serif;text-align:left}
+@media(max-width:900px){
+ html[lang=fa] .hero h1{font-size:clamp(38px,8vw,68px)!important}
+}
+@media(max-width:560px){
+ html[lang=fa] .hero h1{font-size:clamp(36px,8.5vw,52px)!important}
+ html[lang=fa] .page-intro h1{font-size:clamp(30px,7.5vw,46px)}
+ html[lang=fa] .writing-channel,html[lang=fa] .writing-channel:first-child{padding:20px 0;border-left:0}
+}
+html[lang=fa] .paper .original-title{font-weight:500;margin-bottom:8px}

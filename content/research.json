@@ -4,20 +4,32 @@
     "slug": "quantum-fields-gravity-cosmology",
     "subtitle": "Quantum field theory, higher-form symmetries, cosmological correlators, and time",
     "art": "cosmo",
-    "image": ""
+    "image": "",
+    "fa": {
+      "title": "میدان‌های کوانتومی، گرانش و کیهان‌شناسی",
+      "subtitle": "نظریهٔ میدان‌های کوانتومی، تقارن‌های فرم‌های بالاتر، توابع همبستگی کیهان‌شناختی و زمان"
+    }
   },
   {
     "title": "Large-Scale Structure & Observational Cosmology",
     "slug": "observational-cosmology",
     "subtitle": "Cosmological observations, large-scale structure, the intergalactic medium, and gravitational waves",
     "art": "structure",
-    "image": ""
+    "image": "",
+    "fa": {
+      "title": "ساختارهای بزرگ‌مقیاس و کیهان‌شناسی رصدی",
+      "subtitle": "رصدهای کیهان‌شناختی، ساختارهای بزرگ‌مقیاس، محیط میان‌کهکشانی و امواج گرانشی"
+    }
   },
   {
     "title": "Quantum Foundation",
     "slug": "quantum-information-gravity",
     "subtitle": "Gravity-mediated entanglement, quantum information, and algebraic approaches to LOCC",
     "art": "entangle",
-    "image": ""
+    "image": "",
+    "fa": {
+      "title": "مبانی کوانتومی",
+      "subtitle": "درهم‌تنیدگی با واسطهٔ گرانش، اطلاعات کوانتومی و رویکردهای جبری به LOCC"
+    }
   }
 ]

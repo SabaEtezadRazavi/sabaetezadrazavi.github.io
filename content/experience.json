@@ -4,20 +4,38 @@
     "title": "Research Intern",
     "venue": "Max Planck Institute for Gravitational Physics (Albert Einstein Institute), Hannover, Germany — Observational Relativity and Cosmology",
     "note": "With Sumit Kumar (Alexander Nitz group). Understanding the accuracy and bias in the estimation of the Hubble constant using binary black hole merger events and galaxy catalogs.",
-    "links": []
+    "links": [],
+    "fa": {
+      "date": "اکتبر ۲۰۲۱ – ژانویهٔ ۲۰۲۲",
+      "title": "کارآموز پژوهشی",
+      "venue": "مؤسسهٔ ماکس پلانک برای فیزیک گرانشی (مؤسسهٔ آلبرت اینشتین)، هانوفر، آلمان — نسبیت و کیهان‌شناسی رصدی",
+      "note": "با سومیت کومار (گروه الکساندر نیتز). بررسی دقت و سوگیری تخمین ثابت هابل با استفاده از رویدادهای ادغام دوتایی سیاه‌چاله‌ها و فهرست‌های کهکشانی."
+    }
   },
   {
     "date": "Jul – Oct 2021",
     "title": "Research Intern",
     "venue": "Max Planck Institute for Astronomy, Heidelberg, Germany — High-z group, Cosmology and Galaxies",
     "note": "With Sarah Bosman and Frederick Davies. Constraining temperature fluctuations in the IGM during helium reionization.",
-    "links": []
+    "links": [],
+    "fa": {
+      "date": "ژوئیه – اکتبر ۲۰۲۱",
+      "title": "کارآموز پژوهشی",
+      "venue": "مؤسسهٔ ماکس پلانک برای اخترشناسی، هایدلبرگ، آلمان — گروه کهکشان‌ها در انتقال‌به‌سرخ بالا، کیهان‌شناسی و کهکشان‌ها",
+      "note": "با سارا بوسمن و فردریک دیویس. محدود کردن نوسانات دما در محیط میان‌کهکشانی در دورهٔ بازیونش هلیوم."
+    }
   },
   {
     "date": "Dec 2020 – Dec 2021",
     "title": "Research Assistant",
     "venue": "Sharif University of Technology, Tehran, Iran — Department of Physics",
     "note": "With Shant Baghram and Sadegh Raeisi. Studying large-scale dark matter structure formation using deep learning methods.",
-    "links": []
+    "links": [],
+    "fa": {
+      "date": "دسامبر ۲۰۲۰ – دسامبر ۲۰۲۱",
+      "title": "دستیار پژوهشی",
+      "venue": "دانشگاه صنعتی شریف، تهران، ایران — دانشکدهٔ فیزیک",
+      "note": "با شانت باغرام و صادق رئیسی. مطالعهٔ شکل‌گیری ساختارهای بزرگ‌مقیاس مادهٔ تاریک با روش‌های یادگیری عمیق."
+    }
   }
 ]

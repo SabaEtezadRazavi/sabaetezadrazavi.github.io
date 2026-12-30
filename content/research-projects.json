@@ -5,7 +5,10 @@
     "title": "Cosmological correlators",
     "image": "",
     "image_alt": "",
-    "links": []
+    "links": [],
+    "fa": {
+      "title": "توابع همبستگی کیهان‌شناختی"
+    }
   },
   {
     "category": "quantum-fields-gravity-cosmology",
@@ -13,7 +16,10 @@
     "title": "Higher-form symmetries in Einstein gravity",
     "image": "",
     "image_alt": "",
-    "links": []
+    "links": [],
+    "fa": {
+      "title": "تقارن‌های فرم‌های بالاتر در گرانش اینشتین"
+    }
   },
   {
     "category": "quantum-fields-gravity-cosmology",
@@ -21,7 +27,10 @@
     "title": "Clocks and observers",
     "image": "",
     "image_alt": "",
-    "links": []
+    "links": [],
+    "fa": {
+      "title": "ساعت‌ها و ناظران"
+    }
   },
   {
     "category": "observational-cosmology",
@@ -38,7 +47,11 @@
         "GitHub project",
         "https://github.com/Machine-Learning-in-Structure-formation/NLSFML"
       ]
-    ]
+    ],
+    "fa": {
+      "title": "ساختارهای بزرگ‌مقیاس و یادگیری ماشین",
+      "image_alt": "معماری شبکهٔ عصبی کانولوشنی برای بررسی جرم هاله‌های مادهٔ تاریک"
+    }
   },
   {
     "category": "observational-cosmology",
@@ -53,7 +66,11 @@
         "Paper",
         "https://arxiv.org/abs/2501.05575"
       ]
-    ]
+    ],
+    "fa": {
+      "title": "τ و نوسانات دما در محیط میان‌کهکشانی",
+      "image_alt": "شکل اصلی پژوهش دربارهٔ نوسانات دمای محیط میان‌کهکشانی"
+    }
   },
   {
     "category": "observational-cosmology",
@@ -70,7 +87,11 @@
         "GitHub project",
         "https://github.com/SabaEtezadRazavi/GWAstro"
       ]
-    ]
+    ],
+    "fa": {
+      "title": "اندازه‌گیری H₀ با امواج گرانشی",
+      "image_alt": "توزیع‌های پسین پارامترهای رویدادهای امواج گرانشی"
+    }
   },
   {
     "category": "quantum-information-gravity",
@@ -78,7 +99,10 @@
     "title": "Non-locality in gravity-mediated entanglement",
     "image": "",
     "image_alt": "",
-    "links": []
+    "links": [],
+    "fa": {
+      "title": "ناموضعیت در درهم‌تنیدگی با واسطهٔ گرانش"
+    }
   },
   {
     "category": "quantum-information-gravity",
@@ -86,6 +110,9 @@
     "title": "Algebraic LOCC",
     "image": "",
     "image_alt": "",
-    "links": []
+    "links": [],
+    "fa": {
+      "title": "LOCC جبری"
+    }
   }
 ]
